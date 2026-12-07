@@ -1,0 +1,318 @@
+{
+  "model_as_of": "2026-11-14",
+  "context_warning": "Docs checked Dec7 UTC / Dec8 UTC+07; not historically synchronized to the financial snapshot. All execution unauthorized. Budget numbers are inherited illustrative scenarios, not product quotes.",
+  "routes": {
+    "steakhouse-financial": {
+      "status": "conditional",
+      "sources": [
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "product": "Vault curator, not a direct deposit account. Official terms identify Morpho; docs distinguish Instant and Term vaults. Ethereum, Base and Solana are named in the docs hub.",
+      "minimum": "Minimum ticket not established.",
+      "exit": "Docs distinguish immediate redemption for Instant from Term redemption timelocks; selected vault liquidity/fees unverified.",
+      "eligibility": "Restricted-jurisdiction and other Eligible User requirements apply; personal eligibility unknown",
+      "next": "Compare Prime/Instant versus Term mandates in official product docs; identify a specific asset/vault and its underlying Morpho terms",
+      "stop": "Do not extrapolate a Base cost allowance to an unidentified vault or assume unrestricted retail access.",
+      "conflicts": "Curator sets strategy parameters; operator disclaims fiduciary duty.",
+      "execution_authorized": false,
+      "checked_utc": "2026-12-07",
+      "historical_sync": "unverified",
+      "rewards": "unknown; no token-launch reward or airdrop entitlement established"
+    },
+    "veda": {
+      "status": "conditional",
+      "sources": [
+        "S01"
+      ],
+      "product": "Veda is BoringVault infrastructure: Teller processes deposits and mints shares; not one universal retail pool.",
+      "minimum": "Asset support, chain and minimum depend on the selected vault; unknown here.",
+      "exit": "Configurable share locks; instant exit only with enabled configuration and buffer liquidity, otherwise BoringQueue with configurable maturity/solver fulfillment.",
+      "eligibility": "Selected partner/vault eligibility unverified",
+      "next": "Identify a partner vault, its accepted asset/chain, Teller and share-lock terms from documentation before any route selection",
+      "stop": "No selected vault, asset, eligibility or live fee quote. Do not infer an Ink deposit route from snapshot chain order.",
+      "conflicts": "Infrastructure/provider docs describe mechanisms, not guaranteed solvency or redemption.",
+      "execution_authorized": false,
+      "checked_utc": "2026-12-07",
+      "historical_sync": "unverified",
+      "rewards": "unknown; no token-launch reward or airdrop entitlement established"
+    },
+    "sentora-curator": {
+      "status": "conditional",
+      "sources": [
+        "S06"
+      ],
+      "product": "Sentora curates a pathUSD vault on Morpho on Tempo; borrowers post cbBTC. Depositors supply pathUSD, not cbBTC collateral.",
+      "minimum": "Minimum and retail access not stated in the retrieved announcement.",
+      "exit": "Selected vault withdrawal constraints/fees not established.",
+      "eligibility": "Retail availability and legal eligibility unknown",
+      "next": "Read the pathUSD vault mandate and isolate loan asset from borrower collateral; obtain exit and legal terms before route selection",
+      "stop": "Do not apply the Ethereum-ledger gas estimate to a Tempo product. No direct deposit into the curator company.",
+      "conflicts": "Issuer announcement promotes its own risk-management service; no independent safety assurance.",
+      "execution_authorized": false,
+      "checked_utc": "2026-12-07",
+      "historical_sync": "unverified",
+      "rewards": "unknown; no token-launch reward or airdrop entitlement established"
+    },
+    "anemoy-capital": {
+      "status": "research-only",
+      "sources": [
+        "S02",
+        "S13"
+      ],
+      "product": "Anemoy JTRSY is a regulated tokenized Treasury fund distributed via Centrifuge, not a permissionless retail farm.",
+      "minimum": "Current minimum unknown. Historic 2023 LTF report: 20,000 USDC; not asserted as JTRSY terms today.",
+      "exit": "Current issuer page says daily redemptions, not guaranteed same-day settlement; historic LTF report says 7 business days. Current legal terms unresolved.",
+      "eligibility": "Historic report restricts LTF to sophisticated non-US investors with KYC/AML; current JTRSY eligibility not verified",
+      "next": "Research only / skip: compare current offering documents with historic LTF report; do not subscribe or submit identity",
+      "stop": "No verified eligible retail route or current minimum ticket. Original skip budget remains a screen, never a recommendation.",
+      "conflicts": "Fund issuer marketing; original credit-group report is historic and warns its assessments may change.",
+      "execution_authorized": false,
+      "checked_utc": "2026-12-07",
+      "historical_sync": "unverified",
+      "rewards": "unknown; no token-launch reward or airdrop entitlement established"
+    },
+    "usdd": {
+      "status": "documented-route",
+      "sources": [
+        "S03"
+      ],
+      "product": "Official Savings guide documents USDD deposits for sUSDD on Ethereum and BNB Chain; NOT the snapshot-first Tron CDP route.",
+      "minimum": "Minimum not published in retrieved guide.",
+      "exit": "Guide states no lock-up and withdrawal burns sUSDD for USDD; execution, liquidity and future availability not tested.",
+      "eligibility": "Personal/jurisdiction eligibility and complete terms unverified",
+      "next": "Study the Savings deposit/share/withdraw sequence, stablecoin/depeg risk and selected-chain terms; do not mint or borrow against collateral",
+      "stop": "Tron budget and holding days are inherited hypothetical numbers, not quotes for this documented EVM savings route.",
+      "conflicts": "Issuer yield description is promotional; savings interest is not evidence of a future governance-token reward.",
+      "execution_authorized": false,
+      "checked_utc": "2026-12-07",
+      "historical_sync": "unverified",
+      "rewards": "unknown; no token-launch reward or airdrop entitlement established"
+    },
+    "gauntlet": {
+      "status": "conditional",
+      "sources": [
+        "S07",
+        "S08"
+      ],
+      "product": "Gauntlet is a Morpho vault curator. Its dated launch article names WETH Prime, USDC Prime and MKR Blended vaults.",
+      "minimum": "Minimum not established; specific current asset/chain/vault availability unverified.",
+      "exit": "VaultBook describes liquidity constraints and idle markets; not all deposits are necessarily immediately withdrawable. Risk-change notice is not a user lock.",
+      "eligibility": "Personal eligibility and current terms unverified",
+      "next": "Compare the USDC Prime mandate with alternatives using the linked Morpho product documentation; assess withdrawal liquidity and fee recipients",
+      "stop": "2024 launch terms do not prove current fees or Base availability. No direct company deposit.",
+      "conflicts": "Gauntlet explicitly discloses potential conflicts; performance fees cannot be reclaimed. Historical 0% launch fees are not current fees.",
+      "execution_authorized": false,
+      "checked_utc": "2026-12-07",
+      "historical_sync": "unverified",
+      "rewards": "unknown; no token-launch reward or airdrop entitlement established"
+    },
+    "nonce-capital": {
+      "status": "research-only",
+      "sources": [
+        "S05",
+        "S01"
+      ],
+      "product": "Veda ecosystem identifies Nonce as an EtherFi strategy curator using Veda infrastructure, not a standalone deposit pool.",
+      "minimum": "Selected EtherFi vault asset, chain and minimum not established.",
+      "exit": "Veda framework has configurable locks/queues; no Nonce-specific exit terms established.",
+      "eligibility": "Retail route and selected-vault eligibility unverified",
+      "next": "Research only / skip: locate current EtherFi product documentation explicitly naming Nonce plus its asset and withdrawal rules",
+      "stop": "Ecosystem affiliation alone does not verify a usable retail vault or current strategy mandate.",
+      "conflicts": "Partner ecosystem listing is promotional; no independent risk or incentive verification.",
+      "execution_authorized": false,
+      "checked_utc": "2026-12-07",
+      "historical_sync": "unverified",
+      "rewards": "unknown; no token-launch reward or airdrop entitlement established"
+    },
+    "b14g": {
+      "status": "documented-route",
+      "sources": [
+        "S04",
+        "S09",
+        "S14"
+      ],
+      "product": "Documented self-custodial native BTC staking through Babylon via b14g; separate Babylon co-staking order, not wrapped-BTC sidechain lending.",
+      "minimum": "Guide publishes 0.005 BTC minimum; dollar equivalent and affordability unknown. BABY gas also required.",
+      "exit": "Guide states early unbonding requires 301 Bitcoin blocks (about 3 days), followed by BTC withdrawal; not an instant exit.",
+      "eligibility": "Wallet support, legal eligibility and ability to meet minimum unverified",
+      "next": "Study native BTC stake/finality-provider and Babylon order sequence, reward-sharing and slashing terms; compare minimum and unbonding risk before considering the product",
+      "stop": "Do not sign pre-signed slashing/binding transactions; no BTC/BABY funding authorized. Retained scenario dollars do not establish affordability.",
+      "conflicts": "Docs promote co-staking rewards; season-1 points index says Ended. Current reward entitlement is unknown.",
+      "execution_authorized": false,
+      "checked_utc": "2026-12-07",
+      "historical_sync": "unverified",
+      "rewards": "unknown; no token-launch reward or airdrop entitlement established"
+    }
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://docs.veda.tech/integrations/deposits-and-withdrawals-overview",
+      "retrieved_utc": "2026-12-07T17:48:11Z/2026-12-07T17:48:20Z",
+      "date_stated": null,
+      "exact_quotes": [
+        "Share lock period",
+        "your shares may be locked for a configurable period",
+        "Which method to use depends on the vault's configuration and current liquidity conditions."
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S02",
+      "url": "https://anemoy.io/funds/jtrsy",
+      "retrieved_utc": "2026-12-07T17:48:11Z/2026-12-07T17:48:20Z",
+      "date_stated": null,
+      "exact_quotes": [
+        "The fund balances monthly, offers daily redemptions",
+        "Contact us to get access."
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S03",
+      "url": "https://docs.usdd.io/user-guide/usdd-savings",
+      "retrieved_utc": "2026-12-07T17:48:11Z/2026-12-07T17:48:20Z",
+      "date_stated": null,
+      "exact_quotes": [
+        "Guide Scope: Ethereum and BNB Chain",
+        "There is no lock-up period \u2014 you can withdraw anytime."
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S04",
+      "url": "https://docs.b14g.xyz/llms.txt",
+      "retrieved_utc": "2026-12-07T17:48:11Z/2026-12-07T17:48:20Z",
+      "date_stated": null,
+      "exact_quotes": [
+        "b14g Points Season 1 (Ended)"
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S05",
+      "url": "https://veda.tech/ecosystem/nonce-capital",
+      "retrieved_utc": "2026-12-07T17:48:11Z/2026-12-07T17:48:20Z",
+      "date_stated": null,
+      "exact_quotes": [
+        "Nonce Capital is a vault curator that builds onchain yield strategies for EtherFi."
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S06",
+      "url": "https://sentora.com/research/articles/sentora-launches-morpho-vault-to-support-institutional-defi-on-tempo",
+      "retrieved_utc": "2026-12-07T17:48:35.195239+00:00",
+      "date_stated": null,
+      "exact_quotes": [
+        "Users deposit pathUSD into the vault.",
+        "Sentora acts as curator for the vault"
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.gauntlet.xyz/resources/gauntlet-launches-weth-usdc-and-mkr-vaults-on-morpho",
+      "retrieved_utc": "2026-12-07T17:48:35.195239+00:00",
+      "date_stated": "2024-03-13",
+      "exact_quotes": [
+        "Gauntlet USDC Prime",
+        "March 13, 2024",
+        "Performance fees paid to Gauntlet cannot be reclaimed after the vault pays them.",
+        "our interests as a separate entity may at times conflict"
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S08",
+      "url": "https://vaultbook.gauntlet.xyz/vaults/morpho-vaults/vault-curation-considerations-a-deeper-dive/asset-liquidity",
+      "retrieved_utc": "2026-12-07T17:48:35.195239+00:00",
+      "date_stated": null,
+      "exact_quotes": [
+        "Liquidity available for immediate withdrawals must be greater than a predetermined withdrawal amount"
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S09",
+      "url": "https://docs.b14g.xyz/user-guide/for-btc-holders/guide-btc-staking-babylon/unbonding-via-web.md",
+      "retrieved_utc": "2026-12-07T17:48:35.195239+00:00",
+      "date_stated": null,
+      "exact_quotes": [
+        "This will start a 301 Bitcoin-block unbonding period"
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.steakhouse.financial/docs",
+      "retrieved_utc": "2026-12-07T17:48:20Z..2026-12-07T17:56:07Z (bounded window; exact retrieval instant unrecorded)",
+      "date_stated": null,
+      "exact_quotes": [
+        "Steakhouse Financial is a DeFi vault curator"
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S11",
+      "url": "https://www.steakhouse.financial/docs/documents/disclaimers/vaults",
+      "retrieved_utc": "2026-12-07T17:48:20Z..2026-12-07T17:56:07Z (bounded window; exact retrieval instant unrecorded)",
+      "date_stated": null,
+      "exact_quotes": [
+        "We act solely as Vault curators",
+        "The user must not be physically located in, or a resident of, any Restricted Jurisdiction"
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.steakhouse.financial/docs/products",
+      "retrieved_utc": "2026-12-07T17:49:29.981818+00:00",
+      "date_stated": null,
+      "exact_quotes": [
+        "Instant for variable-rate with immediate redemption, Term for fixed-rate with a redemption timelock"
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S13",
+      "url": "https://gov.centrifuge.io/t/pop-report-anemoy-liquid-treasury-fund-1/5868",
+      "retrieved_utc": "2026-12-07T17:49:29.981818+00:00",
+      "date_stated": "2023-12-05; page metadata modified 2026-02-14; historic report, not current offering terms",
+      "exact_quotes": [
+        "Minimum Senior tranche investment: 20,000 USDC",
+        "Investor Eligibility: Sophisticated Private Investors who are not U.S. persons",
+        "2023-12-05T15:43:28Z"
+      ],
+      "primary_basis": "Centrifuge Credit Group original onboarding report; not current issuer terms",
+      "historical_sync_to_snapshot": "unverified"
+    },
+    {
+      "id": "S14",
+      "url": "https://docs.b14g.xyz/user-guide/for-btc-holders/guide-btc-staking-babylon/staking-via-web.md",
+      "retrieved_utc": "2026-12-07T17:49:29.981818+00:00",
+      "date_stated": null,
+      "exact_quotes": [
+        "Minimum amount: 0.005 BTC.",
+        "301 Bitcoin blocks",
+        "a small amount of BABY tokens"
+      ],
+      "primary_basis": "Issuer/operator documentation",
+      "historical_sync_to_snapshot": "unverified"
+    }
+  ]
+}
