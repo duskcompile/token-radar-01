@@ -4,9 +4,9 @@ A token launch radar: reads a sealed protocol snapshot (758 protocols, >= $5M TV
 
 Built for [make.fun token-radar-01](https://make.fun/bounty/token-radar-01) with the [Gemini CLI](https://github.com/google-gemini/gemini-cli) harness (model `gemini-3-flash-preview`), recorded in sealed sessions.
 
-[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
-[![rank](https://make.fun/badge/token-radar-01/duskcompile/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
-[![reward](https://make.fun/badge/token-radar-01/duskcompile/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![make.fun token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/fangyuangy/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/fangyuangy/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01)
 
 ## What it does
 
@@ -28,7 +28,3 @@ Input: `/input/snapshot.json` (sealed). Output: `/output/board.json`, `/output/d
 ## License
 
 MIT — see LICENSE.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>

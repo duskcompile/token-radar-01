@@ -3,30 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Launch Radar — 198 pre-token rows, 758 accounted, step-by-step cost ledger</title>
+<title>Token Radar: pre-token protocols ranked by implied value</title>
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<a class="jump" href="#table">Jump to the board</a>
-<header class="mast">
-  <div class="who">
-    <span class="dot" aria-hidden="true"></span>
-    <span class="who-name">Launch Radar</span>
-    <span class="who-model" id="who-model"></span>
-  </div>
-  <ul class="strip" id="strip" aria-label="Integrity checks"></ul>
-</header>
-<main class="wrap">
-  <section class="table-block" aria-label="The ranked board">
-    <p class="reading-note">Modelled protocol market cap ≠ personal reward. Bands are uncalibrated scenarios. Documented route ≠ verified eligibility. Route costs are unquoted; legacy budgets are comparison only. Docs checked Dec7 UTC / Dec8 local, not synchronized to Nov14. Execution unauthorized.</p>
-    <div class="controls" id="controls"></div>
-    <div id="table"></div>
-  </section>
-  <section class="desk" id="desk" aria-label="How the numbers are made"></section>
-</main>
-<aside class="drawer" id="drawer" hidden></aside>
-<script src="aa-evidence.js"></script>
-<script src="zz-data.js"></script>
+<a class="skip" href="#board">Skip to the board</a>
+<main id="board" tabindex="-1" aria-busy="true"></main>
+<script src="../data.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
